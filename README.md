@@ -262,8 +262,7 @@ tee-anchor/
 │       ├── cca_provision.{hpp,cpp}      CCA token (CBOR/COSE) parsing + verification with the CPAK pin + instance-id extraction
 │       ├── cca_cpak_pubkey.hpp          CPAK pin (QEMU dev key = TF-M cca_platform.pem, P-384)
 │       └── cca_sample/                  sample for obtaining a CCA token (QEMU RME stack + headless driver)
-├── verify/                     verify subcommand
-└── docs/                       design documents
+└── verify/                     verify subcommand
 ```
 
 The benchmark tool used for the performance evaluation and its README.md are also bundled, but they have not been organized at all and the README.md was written by Claude, so they are included strictly for reference purposes only.
@@ -505,8 +504,7 @@ tee-anchor/
 │       ├── cca_provision.{hpp,cpp}      CCA token(CBOR/COSE) パース + CPAK pin で検証 + instance-id 抽出
 │       ├── cca_cpak_pubkey.hpp          CPAK pin (QEMU dev 鍵 = TF-M cca_platform.pem, P-384)
 │       └── cca_sample/                  CCA token 取得サンプル (QEMU RME スタック + headless driver)
-├── verify/                     verify サブコマンド
-└── docs/                       設計ドキュメント
+└── verify/                     verify サブコマンド
 ```
 
 性能評価に使用したベンチマークツール及びそのREADME.mdも同梱しているが、整理が全くできておらず、README.mdもClaudeに記述させたものであるため、あくまでも参考用としてのみの目的での同梱である。

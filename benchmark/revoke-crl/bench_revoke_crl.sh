@@ -99,7 +99,6 @@ if [ -z "$QUOTE" ]; then
     else
         cands=( \
             "${BUNDLE_DIR:-}/quote.dat" \
-            "$HOME/Develop/Humane-RAFW-MAA-rev/quote.dat" \
             "$HOME/Develop/Humane-RAFW-MAA/quote.dat" \
             "$SCRIPT_DIR/quote.dat" )
     fi

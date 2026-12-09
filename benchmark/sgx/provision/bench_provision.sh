@@ -72,7 +72,6 @@ QUOTE="${QUOTE:-}"
 if [ -z "$QUOTE" ]; then
     for c in \
         "${BUNDLE_DIR:-}/quote.dat" \
-        "$HOME/Develop/Humane-RAFW-MAA-rev/quote.dat" \
         "$HOME/Develop/Humane-RAFW-MAA/quote.dat" \
         "$SCRIPT_DIR/quote.dat"; do
         [ -n "$c" ] && [ -f "$c" ] && { QUOTE="$c"; break; }
